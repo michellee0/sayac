@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Basit Sayaç</title>
+  </head>
+  <body>
+    <h1>Sayacım:</h1>
+    <p id="sayac">0</p>
+
+    <script>
+      let sayi = 0;
+      setInterval(() => {
+        sayi++;
+        document.getElementById("sayac").innerText = sayi;
+      }, 1000);
+    </script>
+  </body>
+</html>
